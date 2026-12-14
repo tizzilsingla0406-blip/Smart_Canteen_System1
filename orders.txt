@@ -1,0 +1,42 @@
+================================
+Order ID: O501
+Customer: Tizzil
+Status: PLACED
+Pizza | Quantity: 2 | Subtotal: Rs. 500.0
+Total: Rs. 500.0
+================================
+
+================================
+Order ID: O501
+Customer: tizzil 
+Status: PLACED
+Burger | Quantity: 2 | Subtotal: Rs. 240.0
+Total: Rs. 240.0
+================================
+
+================================
+Order ID: O501
+Customer: tizzil 
+Status: PLACED
+Pizza | Quantity: 3 | Subtotal: Rs. 750.0
+Total: Rs. 750.0
+================================
+
+================================
+Order ID: O501
+Customer: Tridash
+Status: PLACED
+Pizza | Quantity: 1 | Subtotal: Rs. 250.0
+Total: Rs. 250.0
+================================
+
+Order ID: O1797151486026
+Customer: tj
+Final Amount: Rs. 262.5
+Payment: UPI - SUCCESS
+-----------------------------
+Order ID: O1797245023099
+Customer: TRIDASH
+Final Amount: Rs. 252.0
+Payment: CASH - SUCCESS
+-----------------------------

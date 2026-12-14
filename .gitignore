@@ -1,0 +1,12 @@
+# Local database credentials
+db.properties
+# Java build output
+out/
+*.class
+sources.txt
+# IDE files
+.vscode/
+.idea/
+# OS files
+.DS_Store
+Thumbs.db

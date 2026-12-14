@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/smart_canteen?useSSL=false&serverTimezone=UTC
+db.username=root
+db.password=9200
